@@ -1,4 +1,4 @@
-# Hi, I'm [Brian Omondi]
+# Hi, I'm Brian Omondi
 
 ## About Me
 - I'm currently learning [programming].
