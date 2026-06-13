@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm [Brian Omondi]
 
-<!--
-**brianomondi185-cyber/brianomondi185-cyber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+- I'm currently learning [programming].
+- I'm interested in [Programming and AI].
+- I'm looking to collaborate on [UI Ux].
 
-Here are some ideas to get you started:
+## Skills I'm Building
+- Git and GitHub
+- ["Python,HTML/CSS,Machine Learning]
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Projects
+- 
+
+## How to Reach Me
+- Email: [brianomondi185@gmail.com]
+  
